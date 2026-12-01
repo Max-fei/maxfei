@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-26T07:41:16.000Z",
-  "pending": false,
-  "pendingNote": null,
+  "updatedAt": "2026-12-01T06:46:52.000Z",
+  "pending": true,
+  "pendingNote": "Tibo 已预告全球额度重置将于太平洋时间 12 月 1 日下午约 4 点（北京时间 12 月 2 日上午约 8 点）进行，等待确认",
   "lastConfirmedAt": "2026-10-28T06:29:38.000Z",
   "lastConfirmedDate": "2026-10-28",
   "metrics": {
@@ -11,6 +11,15 @@
     "lastResetDate": "2026-10-28"
   },
   "events": [
+    {
+      "id": "reset-2127647342405054646",
+      "date": "2026-12-01",
+      "kind": "quota_reset",
+      "status": "pending",
+      "summaryZh": "预告：全球额度重置（太平洋时间 12 月 1 日约下午 4 点，待确认）",
+      "postExcerpt": "Global reset tomorrow around 4pm PST. We're so back",
+      "postedAt": "2026-12-01T06:13:50.000Z"
+    },
     {
       "id": "banked-2125853628250599730",
       "date": "2026-11-26",
