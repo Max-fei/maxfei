@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-02T05:15:02.000Z",
-  "pending": true,
-  "pendingNote": "Tibo 已确认上次全球额度重置已完成，并预告将于太平洋时间 12 月 2 日当天结束前（EOD，不指定具体时刻）再次重置，等待确认",
-  "lastConfirmedAt": "2026-12-02T04:44:12.000Z",
-  "lastConfirmedDate": "2026-12-01",
+  "updatedAt": "2026-12-03T08:14:49.840Z",
+  "pending": false,
+  "pendingNote": null,
+  "lastConfirmedAt": "2026-12-03T07:47:17.000Z",
+  "lastConfirmedDate": "2026-12-02",
   "metrics": {
-    "resets90d": 12,
+    "resets90d": 13,
     "cards90d": 5,
     "medianIntervalDays": 2,
-    "lastResetDate": "2026-12-01"
+    "lastResetDate": "2026-12-02"
   },
   "events": [
     {
       "id": "reset-2127987172976529572",
       "date": "2026-12-02",
       "kind": "quota_reset",
-      "status": "pending",
-      "summaryZh": "预告：全球额度重置（太平洋时间 12 月 2 日当天结束前，不指定具体时刻，待确认）",
-      "postExcerpt": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-      "postedAt": "2026-12-02T04:44:12.000Z"
+      "status": "confirmed",
+      "summaryZh": "已确认：额度重置完成",
+      "postExcerpt": "My dot just confirmed that the reset is done",
+      "postedAt": "2026-12-03T07:47:17.000Z"
     },
     {
       "id": "reset-2127647342405054646",
