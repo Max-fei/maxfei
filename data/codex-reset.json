@@ -1,16 +1,25 @@
 {
-  "updatedAt": "2026-12-03T08:14:49.840Z",
+  "updatedAt": "2026-12-12T04:50:00.000Z",
   "pending": false,
   "pendingNote": null,
-  "lastConfirmedAt": "2026-12-03T07:47:17.000Z",
-  "lastConfirmedDate": "2026-12-02",
+  "lastConfirmedAt": "2026-12-12T04:09:55.000Z",
+  "lastConfirmedDate": "2026-12-11",
   "metrics": {
-    "resets90d": 13,
+    "resets90d": 14,
     "cards90d": 5,
     "medianIntervalDays": 2,
-    "lastResetDate": "2026-12-02"
+    "lastResetDate": "2026-12-11"
   },
   "events": [
+    {
+      "id": "reset-2131494304573215049",
+      "date": "2026-12-11",
+      "kind": "quota_reset",
+      "status": "confirmed",
+      "summaryZh": "已确认：额度重置完成（太平洋时间 12 月 11 日晚 8 点前落地）",
+      "postExcerpt": "Happy GPT-6.3 Astra day. Reset landed.",
+      "postedAt": "2026-12-12T04:09:55.000Z"
+    },
     {
       "id": "reset-2127987172976529572",
       "date": "2026-12-02",
