@@ -1,16 +1,25 @@
 {
-  "updatedAt": "2026-12-12T04:50:00.000Z",
+  "updatedAt": "2026-12-21T13:12:12.774Z",
   "pending": false,
   "pendingNote": null,
-  "lastConfirmedAt": "2026-12-12T04:09:55.000Z",
-  "lastConfirmedDate": "2026-12-11",
+  "lastConfirmedAt": "2026-12-19T22:21:11.000Z",
+  "lastConfirmedDate": "2026-12-19",
   "metrics": {
-    "resets90d": 14,
+    "resets90d": 15,
     "cards90d": 5,
     "medianIntervalDays": 2,
-    "lastResetDate": "2026-12-11"
+    "lastResetDate": "2026-12-19"
   },
   "events": [
+    {
+      "id": "reset-2134162240869916889",
+      "date": "2026-12-19",
+      "kind": "quota_reset",
+      "status": "confirmed",
+      "summaryZh": "已确认：额度重置完成（太平洋时间 12 月 19 日，Tibo 引用预告帖称 “Back to 100%”）",
+      "postExcerpt": "Back to 100%. What will you do this weekend?",
+      "postedAt": "2026-12-19T22:21:11.000Z"
+    },
     {
       "id": "reset-2131494304573215049",
       "date": "2026-12-11",
